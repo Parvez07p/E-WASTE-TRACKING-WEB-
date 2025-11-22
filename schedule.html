@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Pickup - EcoSafe E-Waste</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="light x1"></div>
+    <div class="light x2"></div>
+    <div class="light x3"></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-recycle"></i>
+            <a href="index.html">EcoSafe</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h1>Schedule E-Waste Pickup</h1>
+            <form id="wasteForm" class="waste-form">
+                <div class="form-group">
+                    <label for="workerName">Your Name</label>
+                    <input type="text" id="workerName" name="workerName" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="location">Pickup Location</label>
+                    <select id="location" name="location" required>
+                        <option value="">Select Location</option>
+                        <option value="north">North Zone</option>
+                        <option value="south">South Zone</option>
+                        <option value="east">East Zone</option>
+                        <option value="west">West Zone</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pickupDate">Preferred Pickup Date</label>
+                    <input type="date" id="pickupDate" name="pickupDate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="wasteType">Type of E-Waste</label>
+                    <select id="wasteType" name="wasteType" required>
+                        <option value="">Select Waste Type</option>
+                        <option value="computers">Computers & Laptops</option>
+                        <option value="mobile">Mobile Phones</option>
+                        <option value="printers">Printers & Scanners</option>
+                        <option value="tv">Televisions</option>
+                        <option value="other">Other Electronics</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="quantity">Estimated Quantity (items)</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Any special instructions or details about the e-waste..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-calendar-check"></i> Schedule Pickup
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 EcoSafe E-Waste Management. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
